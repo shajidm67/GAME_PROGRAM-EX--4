@@ -25,7 +25,7 @@ When IsAiming = true, zoom the camera in (FOV) and slightly shift it over the sh
 
 <img width="1040" height="840" alt="image" src="https://github.com/user-attachments/assets/2f9cfae1-10cc-4ee5-834b-f7886cdf6c81" />
 
-### rifle blueprint
+### rifle blueprint 
 
 <img width="1052" height="657" alt="image" src="https://github.com/user-attachments/assets/0b57ca68-3fb7-4a8f-afb0-e5d06bcbaeef" />
 
